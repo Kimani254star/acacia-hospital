@@ -9,3 +9,8 @@
 - The period pills on the dashboard are now a dropdown: This financial year, Last financial year, Year to date, This month, Last month, This quarter, Last quarter, Last 30 days, Last 90 days, Last 12 months, This week, Today, All time, Custom range. From/To dates beside it show the selected range; editing them switches to Custom range.
 - Financial year starts in October (set window.ACX_FISCAL_START_MONTH to 1-12 to change it); quarters follow the financial year. The default view is unchanged.
 - File changed: app.js.
+
+## Font list
+- Settings > Appearance > Font now shows the requested list, grouped by first letter.
+- A saved font that is no longer in the list goes back to the site default.
+- File changed: acacia-appearance.js.
